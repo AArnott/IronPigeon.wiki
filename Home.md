@@ -30,7 +30,7 @@ Hosting IronPigeon
 There are a small collection of objects that work together to provide the
 functions required to send and receive messages.  These objects can be
 manually and individually instantiated, and properties set on them to point
-to the other objects you've created.  Or you can rely on MEF to do this work
+to the other objects you've created.  Or you can rely on MEF (https://github.com/Microsoft/vs-mef) to do this work
 for you.
 
 When targeting .NET 4.0, use MEF as it is found in the framework under the
